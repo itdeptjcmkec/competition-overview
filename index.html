@@ -235,6 +235,7 @@
     .c17 { --accent: #0f766e; }
     .c18 { --accent: #2e7d32; }
     .c19 { --accent: #6a1b9a; }
+    .c20 { --accent: #3949ab; }
     @media (prefers-color-scheme: dark) {
       .c5 { --accent: #b5cf70; }
       .c6 { --accent: #e5a36c; }
@@ -251,6 +252,7 @@
       .c17 { --accent: #5eead4; }
       .c18 { --accent: #81c784; }
       .c19 { --accent: #ba68c8; }
+      .c20 { --accent: #9fa8da; }
     }
 
     .cards { display: grid; gap: 18px; }
@@ -293,6 +295,7 @@
     .competition.c17 { --brand: #0f766e; }
     .competition.c18 { --brand: #2e7d32; }
     .competition.c19 { --brand: #6a1b9a; }
+    .competition.c20 { --brand: #303f9f; }
     .body { padding: 26px 28px 30px; min-width: 0; }
     .topline { display: flex; justify-content: space-between; gap: 18px; align-items: start; }
     .body h3 { margin: 0; font-size: clamp(1.25rem, 2.5vw, 1.72rem); line-height: 1.28; letter-spacing: -.025em; }
@@ -460,12 +463,12 @@
   <main class="page">
     <section class="hero" aria-labelledby="main-title">
       <div>
-        <h1 id="main-title">十九項中學創科比賽，一頁比較</h1>
+        <h1 id="main-title">二十項中學創科比賽，一頁比較</h1>
         <p class="hero-intro">由參賽人數、作品形式到獎項與截止日期，先看最緊急的，再按年級、組隊情境和所需支援篩選合適機會。</p>
       </div>
       <aside class="snapshot" aria-label="資料狀態">
-        <strong>2026 年 12 月 1 日更新</strong>
-        <p>新增第29屆香港青少年科技創新大賽（香港新一代文化協會）。</p>
+        <strong>2026 年 12 月 11 日更新</strong>
+        <p>新增 JA 科技創變挑戰賽 2027（香港青年成就 JA Hong Kong），並補上第29屆香港青少年科技創新大賽。</p>
       </aside>
     </section>
 
@@ -531,7 +534,7 @@
             <button class="filter" type="button" data-value="visual-design" aria-pressed="false">設計／視覺創作支援</button>
           </div>
         </div>
-        <p class="filter-summary" id="filter-summary" aria-live="polite">顯示全部 18 項比賽</p>
+        <p class="filter-summary" id="filter-summary" aria-live="polite">顯示全部 20 項比賽</p>
       </div>
 
       <div class="compare" id="compare-grid">
@@ -761,6 +764,18 @@
             <li><b>費用</b><span>官方頁未提及</span></li>
             <li><b>主作品</b><span>研究論文／發明品／科幻畫</span></li>
             <li><b>報名截止</b><span>2027 年 1 月 15 日 23:59</span></li>
+          </ul>
+        </article>
+        <article class="comp c20" data-competition="c20" data-grades="junior senior" data-contexts="large" data-eligibility="junior:large;senior:large" data-supports="app prototype">
+          <span class="comp-code">20 · AI 創業</span>
+          <h3>JA 科技創變挑戰賽 2027</h3>
+          <p class="host">香港青年成就（JA Hong Kong）</p>
+          <span class="status open">接受報名</span>
+          <ul class="facts">
+            <li><b>學生人數</b><span>每隊 6–8 人</span></li>
+            <li><b>費用</b><span>官方未提及</span></li>
+            <li><b>主作品</b><span>應用程式原型及創新方案</span></li>
+            <li><b>報名截止</b><span>2027 年 1 月 8 日</span></li>
           </ul>
         </article>
       </div>
@@ -1284,6 +1299,32 @@
             </details>
           </div>
         </article>
+        <article class="competition c20" data-competition="c20" data-grades="junior senior" data-contexts="large" data-eligibility="junior:large;senior:large" data-supports="app prototype">
+          <div class="identity"><span class="num">20</span><span class="grades">中二至中六</span></div>
+          <div class="body">
+            <div class="topline">
+              <div><h3>JA 科技創變挑戰賽 2027（JA Tech for Impact Challenge）</h3><p class="hostline">主辦：香港青年成就（Junior Achievement Hong Kong）</p></div>
+              <span class="deadline-tag">2027 年 1 月 8 日報名截止</span>
+            </div>
+            <div class="action-row" aria-label="JA 科技創變挑戰賽官方連結">
+              <a class="action-link primary" href="https://www.jahk.org/TIC" target="_blank" rel="noopener noreferrer">比賽詳情及報名</a>
+              <a class="action-link" href="https://jahk.org/wp-content/uploads/2026/12/TIC-2027_flyer_Chi-1.pdf" target="_blank" rel="noopener noreferrer">傳單 PDF</a>
+              <span class="action-note">查詢：ic.ja@jahk.org｜3426 3147</span>
+            </div>
+            <div class="grid">
+              <div class="block"><h4>對象與組隊</h4><p>中二至中六學生；每隊 6–8 名學生，可跨學校或跨年級組隊，每校參賽隊數未有限制。主題「以 AI 啟發創業精神」，鼓勵運用科技（包括 AI）為現實生活中的問題設計創新解決方案。</p></div>
+              <div class="block"><h4>賽程重點</h4><p>AI 創新實戰工作坊於 2027 年 1 月 30 日（六）上午 9:30 至下午 5:00 在教育局九龍塘教育服務中心舉行，以廣東話進行，體驗各種 AI 工具（包括代理式 AI），並有業界專家分享及指導；2027 年 4 月中旬設網上程式設計諮詢；初賽於 6 月 2 日（三）提交匯報影片，展示應用程式原型及創新方案。</p></div>
+              <div class="block"><h4>評審準則</h4><p>創新及創意、相關性及實用性、設計及用戶介面、編程技巧及完整性。費用方面，官方傳單及官方頁面未有提及。</p></div>
+            </div>
+            <details>
+              <summary>完整獎項與時間</summary>
+              <div class="detail-content">
+                <p><strong>獎項：</strong>所有參賽同學均可獲發參與獎狀；入圍隊伍（最多 10 隊）完成決賽後各獲港幣 1,000 元獎學金；冠軍港幣 5,000 元獎學金、獎座及獎狀；亞軍港幣 3,000 元獎學金、獎座及獎狀；季軍港幣 2,000 元獎學金、獎座及獎狀。入圍隊伍於總決賽親身向評審匯報，並角逐職場體驗機會。</p>
+                <p><strong>日程：</strong>2027 年 1 月 8 日（五）報名截止；1 月 30 日（六）AI 創新實戰工作坊；4 月中旬網上程式設計諮詢（官方只公布月份）；6 月 2 日（三）初賽提交匯報影片；6 月 18 日（五）公布入圍隊伍；7 月 3 日（六）總決賽。</p>
+              </div>
+            </details>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -1311,6 +1352,7 @@
         <li data-competition="c8"><time datetime="2026-12-31">12.31（四）</time><span class="what">決賽作品最終提交</span><span class="which">未來・無界影像</span></li>
         <li data-competition="c9"><time datetime="2026-12-31">12.31（四）</time><span class="what">報名及作品提交截止</span><span class="which">樂齡科技產品設計賽</span></li>
         <li data-competition="c9"><time datetime="2027-01-07">2027.01.07（四）</time><span class="what">結果公布</span><span class="which">樂齡科技產品設計賽</span></li>
+        <li data-competition="c20"><time datetime="2027-01-08">2027.01.08（五）</time><span class="what">報名截止</span><span class="which">JA 科技創變挑戰賽</span></li>
         <li data-competition="c5"><time datetime="2027-01-08T17:00">2027.01.08（五）</time><span class="what">作品提交截止 · 17:00</span><span class="which">國民身份認同應用程式設計</span></li>
         <li data-competition="c14"><time datetime="2027-01-15">2027.01.15（五）</time><span class="what">報名截止 · 同時提交初步提案</span><span class="which">學生創新大賽</span></li>
         <li data-competition="c19"><time datetime="2027-01-15T23:59">2027.01.15（五）</time><span class="what">報名截止 · 23:59</span><span class="which">第29屆香港青少年科技創新大賽</span></li>
@@ -1318,6 +1360,7 @@
         <li data-competition="c19"><time datetime="2027-01-22">2027.01.22（五）</time><span class="what">作品提交截止</span><span class="which">第29屆香港青少年科技創新大賽</span></li>
         <li data-competition="c6"><time datetime="2027-01-30T23:59">2027.01.30（六）</time><span class="what">設計提交截止 · 23:59</span><span class="which">STEM × 海洋航行器</span></li>
         <li data-competition="c8"><time datetime="2027-01-30">2027.01.30（六）</time><span class="what">頒獎禮</span><span class="which">未來・無界影像</span></li>
+        <li data-competition="c20"><time datetime="2027-01-30">2027.01.30（六）</time><span class="what">AI 創新實戰工作坊</span><span class="which">JA 科技創變挑戰賽</span></li>
         <li data-competition="c17"><time datetime="2027-02-19">2027.02.19（五）</time><span class="what">概念方案提交截止</span><span class="which">Innovation x Technology Competition</span></li>
         <li data-competition="c16"><time datetime="2027-02-27">2027.02.27（六）</time><span class="what">開幕典禮和簡介</span><span class="which">STEM+E Competition</span></li>
         <li data-competition="c4"><time datetime="2027-02-28">2027.02.28（日）</time><span class="what">作品提交截止</span><span class="which">香港創科展</span></li>
@@ -1346,7 +1389,10 @@
         <li data-competition="c16"><time datetime="2027-05-15">2027.05.15（六）</time><span class="what">決賽及頒獎典禮</span><span class="which">STEM+E Competition</span></li>
         <li data-competition="c17"><time datetime="2027-05">2027.05</time><span class="what">決賽匯報（官方只公布月份）</span><span class="which">Innovation x Technology Competition</span></li>
         <li data-competition="c12"><time datetime="2027-05-24">2027.05.24–25<br>（一至二）</time><span class="what">作品展覽</span><span class="which">氫建未來．小紅花 AI 向善挑戰賽</span></li>
+        <li data-competition="c20"><time datetime="2027-06-02">2027.06.02（三）</time><span class="what">初賽提交匯報影片</span><span class="which">JA 科技創變挑戰賽</span></li>
+        <li data-competition="c20"><time datetime="2027-06-18">2027.06.18（五）</time><span class="what">公布入圍隊伍</span><span class="which">JA 科技創變挑戰賽</span></li>
         <li data-competition="c4"><time datetime="2027-06-26">2027.06.26–27<br>（六至日）</time><span class="what">會展展覽</span><span class="which">香港創科展</span></li>
+        <li data-competition="c20"><time datetime="2027-07-03">2027.07.03（六）</time><span class="what">總決賽</span><span class="which">JA 科技創變挑戰賽</span></li>
         <li data-competition="c17"><time datetime="2027-07">2027.07</time><span class="what">公開展覽（官方只公布月份）</span><span class="which">Innovation x Technology Competition</span></li>
       </ol>
       <div class="warning" id="timeline-warning">
