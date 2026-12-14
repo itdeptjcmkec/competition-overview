@@ -236,6 +236,7 @@
     .c18 { --accent: #2e7d32; }
     .c19 { --accent: #6a1b9a; }
     .c20 { --accent: #3949ab; }
+    .c21 { --accent: #0277bd; }
     @media (prefers-color-scheme: dark) {
       .c5 { --accent: #b5cf70; }
       .c6 { --accent: #e5a36c; }
@@ -253,6 +254,7 @@
       .c18 { --accent: #81c784; }
       .c19 { --accent: #ba68c8; }
       .c20 { --accent: #9fa8da; }
+      .c21 { --accent: #4fc3f7; }
     }
 
     .cards { display: grid; gap: 18px; }
@@ -296,6 +298,7 @@
     .competition.c18 { --brand: #2e7d32; }
     .competition.c19 { --brand: #6a1b9a; }
     .competition.c20 { --brand: #303f9f; }
+    .competition.c21 { --brand: #01579b; }
     .body { padding: 26px 28px 30px; min-width: 0; }
     .topline { display: flex; justify-content: space-between; gap: 18px; align-items: start; }
     .body h3 { margin: 0; font-size: clamp(1.25rem, 2.5vw, 1.72rem); line-height: 1.28; letter-spacing: -.025em; }
@@ -463,12 +466,12 @@
   <main class="page">
     <section class="hero" aria-labelledby="main-title">
       <div>
-        <h1 id="main-title">二十項中學創科比賽，一頁比較</h1>
+        <h1 id="main-title">二十一項中學創科比賽，一頁比較</h1>
         <p class="hero-intro">由參賽人數、作品形式到獎項與截止日期，先看最緊急的，再按年級、組隊情境和所需支援篩選合適機會。</p>
       </div>
       <aside class="snapshot" aria-label="資料狀態">
-        <strong>2026 年 12 月 11 日更新</strong>
-        <p>新增 JA 科技創變挑戰賽 2027（香港青年成就 JA Hong Kong），並補上第29屆香港青少年科技創新大賽。</p>
+        <strong>2026 年 12 月 14 日更新</strong>
+        <p>新增全港學界具身智能機械人大挑戰 2027（Vinci AI 蘊思智能主辦），簡介會於 2027 年 1 月 8 日在東蒲舉行。</p>
       </aside>
     </section>
 
@@ -534,7 +537,7 @@
             <button class="filter" type="button" data-value="visual-design" aria-pressed="false">設計／視覺創作支援</button>
           </div>
         </div>
-        <p class="filter-summary" id="filter-summary" aria-live="polite">顯示全部 20 項比賽</p>
+        <p class="filter-summary" id="filter-summary" aria-live="polite">顯示全部 21 項比賽</p>
       </div>
 
       <div class="compare" id="compare-grid">
@@ -776,6 +779,18 @@
             <li><b>費用</b><span>官方未提及</span></li>
             <li><b>主作品</b><span>應用程式原型及創新方案</span></li>
             <li><b>報名截止</b><span>2027 年 1 月 8 日</span></li>
+          </ul>
+        </article>
+        <article class="comp c21" data-competition="c21" data-grades="junior senior" data-contexts="solo pair small mid large" data-eligibility="junior:solo,pair,small,mid,large;senior:solo,pair,small,mid,large" data-supports="engineering ai-solution">
+          <span class="comp-code">21 · 具身智能機械人</span>
+          <h3>全港學界具身智能機械人大挑戰 2027</h3>
+          <p class="host">Vinci AI 蘊思智能（宇樹科技香港官方代理）</p>
+          <span class="status open">簡介會接受登記</span>
+          <ul class="facts">
+            <li><b>學生人數</b><span>組隊人數未公布</span></li>
+            <li><b>費用</b><span>官方未提及</span></li>
+            <li><b>主作品</b><span>救援任務模擬編程＋實體機械人決賽</span></li>
+            <li><b>報名截止</b><span>2027 年 2 月內（日期待公布）</span></li>
           </ul>
         </article>
       </div>
@@ -1325,6 +1340,32 @@
             </details>
           </div>
         </article>
+        <article class="competition c21" data-competition="c21" data-grades="junior senior" data-contexts="solo pair small mid large" data-eligibility="junior:solo,pair,small,mid,large;senior:solo,pair,small,mid,large" data-supports="engineering ai-solution">
+          <div class="identity"><span class="num">21</span><span class="grades">中學組別細節待公布</span></div>
+          <div class="body">
+            <div class="topline">
+              <div><h3>全港學界具身智能機械人大挑戰 2027</h3><p class="hostline">主辦：Vinci AI 蘊思智能（宇樹科技 Unitree Robotics 海外教育合作夥伴及香港官方代理）</p></div>
+              <span class="deadline-tag">2027 年 2 月內報名截止</span>
+            </div>
+            <div class="action-row" aria-label="全港學界具身智能機械人大挑戰簡介會登記及查詢連結">
+              <a class="action-link primary" href="https://bit.ly/4AorR1K" target="_blank" rel="noopener noreferrer">簡介會登記表格</a>
+              <a class="action-link" href="https://vinciai.academy/" target="_blank" rel="noopener noreferrer">主辦機構網站</a>
+              <span class="action-note">活動查詢：WhatsApp +852 9738 2471</span>
+            </div>
+            <div class="grid">
+              <div class="block"><h4>對象與組隊</h4><p>全港中小學均可參加，海報誠邀中、小學校長、STEM 統籌主任、教師及學生。中學組別的年級劃分細節尚未公布；組隊人數及每校隊數上限亦未公布。</p></div>
+              <div class="block"><h4>比賽形式</h4><p>以救援任務為主題，由全班模擬走到實體機械人決賽。學生在 Vinci Simbot 平台同步編程、測試動作及調校方案，無須輪候實機；結合編程與數學，規劃路線、運送物資及分配資源。</p></div>
+              <div class="block"><h4>初賽與決賽</h4><p>初賽以平台模擬完成任務；入圍隊伍在決賽操作宇樹實體機械狗或人形機械人。比賽費用官方未有提及。</p></div>
+            </div>
+            <details>
+              <summary>完整獎項與時間</summary>
+              <div class="detail-content">
+                <p><strong>啟動禮暨簡介會：</strong>2027 年 1 月 8 日（五）下午 4:30–6:00，新蒲崗七寶街 2 號東華三院「東蒲」（TungPo）舉行比賽啟動禮、簡介會暨免費體驗工作坊，內容包括賽事簡介、Vinci Simbot 即場示範、免費體驗工作坊及機械人操作。簡介會現場優先登記免費到校 2 小時培訓工作坊，由 Vinci AI 技術團隊到校講解賽制與參賽策略，名額有限，先到先得。</p>
+                <p><strong>日程（2027 年暫定）：</strong>2 月內比賽報名截止（確實日期未公布）；2–3 月三場現場體驗／練習；4 月內平台模擬初賽；6 月決賽備賽培訓；7 月初實體機械人決賽。各階段確實日期及詳細賽規將另行公布。</p>
+              </div>
+            </details>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -1353,6 +1394,7 @@
         <li data-competition="c9"><time datetime="2026-12-31">12.31（四）</time><span class="what">報名及作品提交截止</span><span class="which">樂齡科技產品設計賽</span></li>
         <li data-competition="c9"><time datetime="2027-01-07">2027.01.07（四）</time><span class="what">結果公布</span><span class="which">樂齡科技產品設計賽</span></li>
         <li data-competition="c20"><time datetime="2027-01-08">2027.01.08（五）</time><span class="what">報名截止</span><span class="which">JA 科技創變挑戰賽</span></li>
+        <li data-competition="c21"><time datetime="2027-01-08">2027.01.08（五）</time><span class="what">啟動禮、簡介會暨免費體驗工作坊 · 下午 4:30–6:00 東蒲</span><span class="which">具身智能機械人大挑戰</span></li>
         <li data-competition="c5"><time datetime="2027-01-08T17:00">2027.01.08（五）</time><span class="what">作品提交截止 · 17:00</span><span class="which">國民身份認同應用程式設計</span></li>
         <li data-competition="c14"><time datetime="2027-01-15">2027.01.15（五）</time><span class="what">報名截止 · 同時提交初步提案</span><span class="which">學生創新大賽</span></li>
         <li data-competition="c19"><time datetime="2027-01-15T23:59">2027.01.15（五）</time><span class="what">報名截止 · 23:59</span><span class="which">第29屆香港青少年科技創新大賽</span></li>
@@ -1361,6 +1403,7 @@
         <li data-competition="c6"><time datetime="2027-01-30T23:59">2027.01.30（六）</time><span class="what">設計提交截止 · 23:59</span><span class="which">STEM × 海洋航行器</span></li>
         <li data-competition="c8"><time datetime="2027-01-30">2027.01.30（六）</time><span class="what">頒獎禮</span><span class="which">未來・無界影像</span></li>
         <li data-competition="c20"><time datetime="2027-01-30">2027.01.30（六）</time><span class="what">AI 創新實戰工作坊</span><span class="which">JA 科技創變挑戰賽</span></li>
+        <li data-competition="c21"><time datetime="2027-02">2027.02 內</time><span class="what">比賽報名截止（確實日期待公布）</span><span class="which">具身智能機械人大挑戰</span></li>
         <li data-competition="c17"><time datetime="2027-02-19">2027.02.19（五）</time><span class="what">概念方案提交截止</span><span class="which">Innovation x Technology Competition</span></li>
         <li data-competition="c16"><time datetime="2027-02-27">2027.02.27（六）</time><span class="what">開幕典禮和簡介</span><span class="which">STEM+E Competition</span></li>
         <li data-competition="c4"><time datetime="2027-02-28">2027.02.28（日）</time><span class="what">作品提交截止</span><span class="which">香港創科展</span></li>
@@ -1373,6 +1416,7 @@
         <li data-competition="c19"><time datetime="2027-03-20">2027.03.20（六）</time><span class="what">頒獎典禮</span><span class="which">第29屆香港青少年科技創新大賽</span></li>
         <li data-competition="c2"><time datetime="2027-03-31">2027.03.31（三）</time><span class="what">作品提交截止</span><span class="which">航天築夢</span></li>
         <li data-competition="c7"><time datetime="2027-03-31T23:59">2027.03.31（三）</time><span class="what">報名兼交件截止 · 23:59</span><span class="which">道路安全 STEAM</span></li>
+        <li data-competition="c21"><time datetime="2027-04">2027.04 內</time><span class="what">平台模擬初賽</span><span class="which">具身智能機械人大挑戰</span></li>
         <li data-competition="c5"><time datetime="2027-04-10">2027.04.10（六）</time><span class="what">網上決賽面試</span><span class="which">國民身份認同應用程式設計</span></li>
         <li data-competition="c13"><time datetime="2027-04-10">2027.04.10（六）</time><span class="what">高峰會及決賽 · 香港城市大學</span><span class="which">香港創科高峰會</span></li>
         <li data-competition="c16"><time datetime="2027-04-10">2027.04.10（六）</time><span class="what">第二次會見初創企業</span><span class="which">STEM+E Competition</span></li>
@@ -1392,6 +1436,7 @@
         <li data-competition="c20"><time datetime="2027-06-02">2027.06.02（三）</time><span class="what">初賽提交匯報影片</span><span class="which">JA 科技創變挑戰賽</span></li>
         <li data-competition="c20"><time datetime="2027-06-18">2027.06.18（五）</time><span class="what">公布入圍隊伍</span><span class="which">JA 科技創變挑戰賽</span></li>
         <li data-competition="c4"><time datetime="2027-06-26">2027.06.26–27<br>（六至日）</time><span class="what">會展展覽</span><span class="which">香港創科展</span></li>
+        <li data-competition="c21"><time datetime="2027-07">2027.07 初</time><span class="what">實體機械人決賽</span><span class="which">具身智能機械人大挑戰</span></li>
         <li data-competition="c20"><time datetime="2027-07-03">2027.07.03（六）</time><span class="what">總決賽</span><span class="which">JA 科技創變挑戰賽</span></li>
         <li data-competition="c17"><time datetime="2027-07">2027.07</time><span class="what">公開展覽（官方只公布月份）</span><span class="which">Innovation x Technology Competition</span></li>
       </ol>
